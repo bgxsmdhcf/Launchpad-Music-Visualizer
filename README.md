@@ -1,7 +1,9 @@
 # Launchpad MK2 声音频谱可视化工具
 
 基于 Windows WASAPI Loopback 音频采集与 Novation Launchpad MK2 RGB SysEx / MIDI 通信的实时频谱与低频灯光可视化工具，附带图形化**可视化控制台**与**调色面板**，支持多 Pattern 切换、中心 90° 旋转、Ch1 / Ch6 独立按键映射与 RGB 预设管理。
+
 本项目基于 https://github.com/samyaksgupta/Launchpad-Mini-Music-Visualizer.git 进行二次开发。
+
 视频链接：https://www.bilibili.com/video/BV1RsChzBEDH?vd_source=0152429835d630ac3f16ba748e78ba59
 
 ---
