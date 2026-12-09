@@ -68,3 +68,29 @@
 
 ```bash
 pip install -r requirements.txt
+```
+
+### 3. 启动程序与常用命令行参数
+运行主脚本（默认主脚本文件名为 `launchpad_visualizer.py`）：
+
+```bash
+python launchpad_visualizer.py
+```
+
+可用命令行参数：
+
+```bash
+# 查看可用的音频 Loopback 设备与 MIDI 输入/输出端口并退出
+python launchpad_visualizer.py --list-devices
+
+# 启动时临时覆盖当前 Pattern 的帧率、增益或平滑度
+python launchpad_visualizer.py --fps 60 --gain 8.0 --smoothing 0.35
+```
+
+### 4. 可选：使用 PyInstaller 重新打包 EXE
+如需重新生成可执行程序，可在安装 `pyinstaller` 后执行（若移动或重命名了项目文件夹，建议通过 `python -m PyInstaller` 调用以避免旧虚拟环境启动器路径失效）：
+
+```bash
+pip install pyinstaller
+python -m PyInstaller --onefile --noconsole --collect-all pyaudiowpatch --collect-all mido --hidden-import rtmidi .\launchpad_visualizer.py
+```
