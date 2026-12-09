@@ -1,0 +1,113 @@
+{
+  "默认火焰紫金": {
+    "height_color_low": [
+      255,
+      30,
+      0
+    ],
+    "height_color_mid": [
+      255,
+      80,
+      245
+    ],
+    "height_color_high": [
+      255,
+      200,
+      20
+    ],
+    "band_color_start": [
+      40,
+      255,
+      120
+    ],
+    "band_color_end": [
+      180,
+      80,
+      255
+    ],
+    "bass_color_low": [
+      0,
+      72,
+      255
+    ],
+    "bass_color_high": [
+      255,
+      152,
+      0
+    ]
+  },
+  "赛博霓虹青粉": {
+    "height_color_low": [
+      0,
+      220,
+      255
+    ],
+    "height_color_mid": [
+      120,
+      60,
+      255
+    ],
+    "height_color_high": [
+      255,
+      40,
+      170
+    ],
+    "band_color_start": [
+      0,
+      255,
+      200
+    ],
+    "band_color_end": [
+      255,
+      60,
+      210
+    ],
+    "bass_color_low": [
+      20,
+      40,
+      255
+    ],
+    "bass_color_high": [
+      255,
+      30,
+      140
+    ]
+  },
+  "极光翡翠冰蓝": {
+    "height_color_low": [
+      10,
+      120,
+      255
+    ],
+    "height_color_mid": [
+      0,
+      245,
+      180
+    ],
+    "height_color_high": [
+      210,
+      255,
+      240
+    ],
+    "band_color_start": [
+      30,
+      255,
+      110
+    ],
+    "band_color_end": [
+      60,
+      160,
+      255
+    ],
+    "bass_color_low": [
+      0,
+      80,
+      200
+    ],
+    "bass_color_high": [
+      80,
+      255,
+      190
+    ]
+  }
+}
